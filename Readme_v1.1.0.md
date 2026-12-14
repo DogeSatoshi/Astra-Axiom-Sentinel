@@ -72,7 +72,14 @@ Automated detection of micro-cap risks, extreme volatility swings, and liquidity
 
 Sentinel features a custom-built Material 3 terminal interface styled in dark navy (`#0A0E14`) and neon green (`#00E676`) with custom Monospace typography optimized for high information density.
 
-![Astra-Axiom Sentinel UI](UI%20Display.png)
+<img width="420" height="852" alt="0" src="https://github.com/user-attachments/assets/4cb7de1e-41ac-4f26-9b75-4cfe884aede3" />
+<img width="420" height="849" alt="1" src="https://github.com/user-attachments/assets/015bf07d-8d5d-4aac-ae6e-a761f6649fa9" />
+<img width="420" height="783" alt="2" src="https://github.com/user-attachments/assets/afe6aaf8-5cb3-478b-b1d9-6c57ff7d71c9" />
+<img width="420" height="784" alt="3" src="https://github.com/user-attachments/assets/b45f84f7-eb8d-476f-98cb-747ec9281eef" />
+<img width="420" height="783" alt="4" src="https://github.com/user-attachments/assets/05b63d91-2f0c-4854-96fb-7455c98dd373" />
+<img width="420" height="785" alt="5" src="https://github.com/user-attachments/assets/7c6d2f1b-ffd0-4136-8c00-3c61e47bb7e1" />
+<img width="420" height="785" alt="6" src="https://github.com/user-attachments/assets/121ed401-1ab8-49a9-bb33-0f013176b238" />
+<img width="420" height="788" alt="7" src="https://github.com/user-attachments/assets/ef31d847-beba-4995-84d0-ce2bd704dc9c" />
 
 The interface is designed for rapid information retrieval: open the application, execute a deep structural scan, inspect the Confluence Score, and move on.
 
